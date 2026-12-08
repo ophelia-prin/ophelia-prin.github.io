@@ -1,0 +1,39 @@
+{
+	"apiVersion": 3,
+	"name": "kubio/copyright",
+	"category": "kubio-site-data",
+	"attributes": {
+		"kubio": {
+			"type": "object"
+		},
+		"template": {
+			"type": "string",
+			"source": "html",
+			"default": "© {year} {site-name}"
+		}
+	},
+	"supports": {
+		"kubio": {
+			"appearanceEffect": true,
+			"elementsEnum": {
+				"OUTER": "outer",
+				"CONTAINER": "container"
+			},
+			"elementsByName": {
+				"outer": {
+					"wrapper": true
+				},
+				"container": {
+					"default": true,
+					"selector": "p"
+				}
+			},
+			"template": {
+				"type": "element",
+				"props": {
+					"name": "outer"
+				}
+			}
+		}
+	}
+}

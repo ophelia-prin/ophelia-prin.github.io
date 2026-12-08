@@ -1,0 +1,61 @@
+{
+    "packages": [
+        {
+            "name": "proteusthemes/wp-content-importer-v2",
+            "version": "v2.1.2",
+            "version_normalized": "2.1.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/proteusthemes/WordPress-Importer.git",
+                "reference": "606c9b057adc1652f572ae32819fcadba79eaf48"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/proteusthemes/WordPress-Importer/zipball/606c9b057adc1652f572ae32819fcadba79eaf48",
+                "reference": "606c9b057adc1652f572ae32819fcadba79eaf48",
+                "shasum": ""
+            },
+            "time": "2026-10-15T06:15:35+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "ProteusThemes\\WPContentImporter2\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0+"
+            ],
+            "authors": [
+                {
+                    "name": "Gregor Capuder",
+                    "email": "capuderg@gmail.com"
+                },
+                {
+                    "name": "Primoz Cigler",
+                    "email": "primoz@proteusnet.com"
+                },
+                {
+                    "name": "Humanmade contributors",
+                    "homepage": "https://github.com/humanmade/WordPress-Importer/graphs/contributors"
+                }
+            ],
+            "description": "Improved WP content importer used in OCDI plugin and MerlinWP.",
+            "keywords": [
+                "content",
+                "import",
+                "proteusthemes",
+                "theme",
+                "wordpress",
+                "wp"
+            ],
+            "support": {
+                "source": "https://github.com/proteusthemes/WordPress-Importer/tree/v2.1.2"
+            },
+            "install-path": "../proteusthemes/wp-content-importer-v2"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}
